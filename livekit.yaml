@@ -1,0 +1,19 @@
+port: 7880
+bind_addresses:
+  - 0.0.0.0
+
+rtc:
+  port_range_start: 50000
+  port_range_end: 60000
+  use_external_ip: true
+  
+keys:
+  APIvrfEWnKxmJ9L2: NrPn8NLrTkLjfqEdO/LJsFswVgR0Z8HTGpWrMiPWwx8=
+
+logging:
+  level: info
+  
+room:
+  auto_create: true
+  empty_timeout: 300
+  max_participants: 10
